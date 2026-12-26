@@ -28,7 +28,7 @@ Everything runs **locally and offline**. No account, installer, or internet conn
 
 ## 📦 Download & Launch
 
-**Release file:** `StegnoMata-1.0.0-windows-x64.zip` — about **107 MB**
+**Release file:** [StegnoMata-1.0.0-windows-x64.zip](https://github.com/MiSFiT-SeCuRiTY/StegnoMata/releases) — about **107 MB**
 
 1. Download the ZIP from the **Releases** section.
 2. Right-click the ZIP → **Extract All…** → extract it to any folder.
