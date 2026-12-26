@@ -1,5 +1,8 @@
 <div align="center">
 
+<img width="2048" height="768" alt="Stegnomata Cyber Forensics Banner" src="https://github.com/user-attachments/assets/8b41c688-2c47-4b7d-b7e8-dd259c8434cf" />
+
+
 # 🕵️ StegnoMata
 
 ### Hide Beyond Visibility.
