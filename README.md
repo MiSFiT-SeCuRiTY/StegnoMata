@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🕵️ StegnoMata
 
 ### Hide Beyond Visibility.
@@ -9,6 +11,11 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-MiSFiT--SeCuRiTy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MiSFiT-SeCuRiTy)
 [![YouTube](https://img.shields.io/badge/YouTube-@MiSFiT__SeCuRiTY-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MiSFiT_SeCuRiTY)
+
+</div>
+
+
+---
 
 **StegnoMata** is a complete steganography and information-hiding workstation for Windows. It lets you conceal text or whole files inside images, audio, video, and documents — then extract them, verify their integrity, inspect carriers, and export reports.
 
